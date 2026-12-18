@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 90" role="img" aria-labelledby="title desc">
+<title id="title">EasyStockMarkets</title><desc id="desc">EasyStockMarkets logo with a rising chart mark</desc>
+<rect x="4" y="8" width="72" height="72" rx="18" fill="#0b4778"/>
+<path d="M20 58V43h10v15H20zm16 0V32h10v26H36zm16 0V20h10v38H52z" fill="#fff"/>
+<path d="M18 27l13 7 13-11 12 5 10-12" fill="none" stroke="#9bdc69" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="92" y="58" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700" letter-spacing="-1.8" fill="#0b4778">EasyStock</text>
+<text x="300" y="58" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700" letter-spacing="-1.8" fill="#68a83b">Markets</text>
+</svg>
